@@ -23,3 +23,21 @@
 * specflow .net core
 * https://www.google.com/search?source=hp&ei=cL7XXa_IO4OIlwTpzqzwAw&q=specflow+.net+core&oq=specfl&gs_l=psy-ab.1.3.0i131l2j0l8.1147.2249..5431...0.0..0.67.298.6......0....1..gws-wiz.......0i10.WxcGoWF_sXk
 * https://specflow.org/documentation/SpecFlow-and-.NET-Core/
+
+
+***
+
+* specflow
+* https://www.google.com/search?source=hp&ei=O77XXcWGC4Xga4Sdk4AB&q=specflow&oq=SPECFLO&gs_l=psy-ab.1.0.0i131j0l9.938.3229..8221...0.0..0.56.316.7......0....1..gws-wiz.......0i10.OACgR6Y0Tf8
+* https://www.automatetheplanet.com/getting-started-specflow/
+* https://www.softwaretestinghelp.com/specflow-tutorial/
+* https://www.tutorialspoint.com/behavior_driven_development/behavior_driven_development_and_specflow.htm
+* https://github.com/techtalk/SpecFlow/wiki
+* https://github.com/cucumber-attic/gherkin
+* https://specflow.org/
+* https://specflow.org/2017/fit-for-purpose-gherkin/
+* https://specflow.org/getting-started/
+* https://specflow.org/plus/documentation/
+* https://specflow.org/documentation/Installation/
+* https://specflow.org/2019/specflow-project-template-with-dotnet-new/
+* https://docs.microsoft.com/en-us/dotnet/core/tools/custom-templates#to-install-a-template-from-a-nuget-package-stored-at-nugetorg
