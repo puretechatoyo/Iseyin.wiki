@@ -41,3 +41,9 @@
 * https://specflow.org/documentation/Installation/
 * https://specflow.org/2019/specflow-project-template-with-dotnet-new/
 * https://docs.microsoft.com/en-us/dotnet/core/tools/custom-templates#to-install-a-template-from-a-nuget-package-stored-at-nugetorg
+
+
+***
+* specflow tutorial
+* https://www.google.com/search?q=specflow+tutorial&rlz=1C1GCEU_enGB854GB854&oq=specflow&aqs=chrome.1.69i57j0l5.5815j0j7&sourceid=chrome&ie=UTF-8
+* https://www.toolsqa.com/
